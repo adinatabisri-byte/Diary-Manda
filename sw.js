@@ -1,4 +1,4 @@
-const CACHE = 'lembar-hari-v2';
+const CACHE = 'lembar-hari-v3';
 const FONT = 'https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Kalam:wght@300;400&family=Nunito:wght@400;700&display=swap';
 const FILE = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => e.waitUntil((async () => {
